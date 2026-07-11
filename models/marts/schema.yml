@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: fct_sample_summary
+    description: "Final core analytics mart summary table."
+    columns:
+      - name: transformed_at
+        description: "Timestamp when the record passed through the intermediate pipeline."
+        tests:
+          - not_null
